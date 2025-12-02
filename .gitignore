@@ -1,0 +1,23 @@
+# macOS system files
+.DS_Store
+.DS_Store?
+*.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Video files (large files)
+*.mp4
+*.mov
+*.avi
+*.mkv
